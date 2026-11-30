@@ -1,14 +1,5 @@
 [
   {
-    "text": "各社のモデル更新、以前は差分を追うだけで一苦労だったけど、最近は「どのタスクに強いか」で住み分けが見えてきた気がする。\n\n全部を一番賢いモデルにやらせる発想、そろそろ卒業した方がいい。\n\n適材適所、人間のチーム編成と変わらない感覚になってきた。",
-    "topic": "ai-trend",
-    "pluginId": null,
-    "slot": "night",
-    "tweetId": "2123853162339565644",
-    "dryRun": false,
-    "postedAt": "2026-11-20T18:57:07.965Z"
-  },
-  {
     "text": "pr-review-toolkit、試しにPR投げてみたらエラー処理の抜け漏れをピンポイントで指摘してきた。\n\n自分じゃ「動くからOK」で流してた箇所だったから地味に刺さった。\n\n人間のレビュアーが見落としがちな地味な粒を拾ってくれる感じ、助かる。\n\nレビュー前の一次チェックとして定着しそう。",
     "topic": "claude-code-plugins",
     "pluginId": "pr-review-toolkit",
@@ -269,5 +260,14 @@
     "tweetId": "2127389123258552675",
     "dryRun": false,
     "postedAt": "2026-11-30T13:07:46.748Z"
+  },
+  {
+    "text": "公式プラグイン「claude-opus-4-5-migration」、Sonnet 4.xからOpus 4.5への移行作業で使ってみた。\n\nモデル文字列の書き換えだけでなくプロンプト側の調整まで自動でやってくれて、手作業で潰すはずだった微調整の時間がごっそり減った。\n\n地味な移行作業ほど自動化の恩恵でかいな。",
+    "topic": "claude-code-plugins",
+    "pluginId": "claude-opus-4-5-migration",
+    "slot": "night",
+    "tweetId": "2127551975336153113",
+    "dryRun": false,
+    "postedAt": "2026-11-30T23:54:53.722Z"
   }
 ]
