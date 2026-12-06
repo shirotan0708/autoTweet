@@ -1,14 +1,5 @@
 [
   {
-    "text": "Claude Codeの公式プラグイン「security-guidance」、.envファイルに書いたAPIキーをコミットしようとした瞬間に警告出してくれた。\n\n9種類のパターン監視してるらしいけど、正直このヒヤリハット一回だけで導入した価値あった。\n\n自分の注意力より仕組みに頼る方が確実だと実感してる。",
-    "topic": "claude-code-plugins",
-    "pluginId": "security-guidance",
-    "slot": "morning",
-    "tweetId": "2125812621089882307",
-    "dryRun": false,
-    "postedAt": "2026-11-26T04:43:19.342Z"
-  },
-  {
     "text": "見積もり出すとき、工数より「仕様が固まってない部分」の見極めに時間かかる。\n\nここ曖昧なまま着手すると後で確実に揉めるってポイント、経験則でしか判断できない。\n\n契約書より先に、認識合わせの議事録を残す方が効いてる気がする。",
     "topic": "web-industry",
     "pluginId": null,
@@ -269,5 +260,14 @@
     "tweetId": "2129539283975331993",
     "dryRun": false,
     "postedAt": "2026-12-06T11:31:45.022Z"
+  },
+  {
+    "text": "N+1問題、クエリログ見て初めて気づくことが多い。\n\nコードレビューの時点では綺麗なループ処理に見えて、実行されて初めて「これ1000回叩いてる」って判明する。\n\neager loadingの存在、知識として知ってるのと習慣になってるのは別物だと実感した。",
+    "topic": "db-knowledge",
+    "pluginId": null,
+    "slot": "night",
+    "tweetId": "2129652586437390825",
+    "dryRun": false,
+    "postedAt": "2026-12-06T19:01:58.413Z"
   }
 ]
