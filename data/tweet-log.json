@@ -1,15 +1,5 @@
 [
   {
-    "text": "Claude Agent SDKで自作ツール作るとき、公式プラグイン「agent-sdk-dev」のセットアップコマンド使ったら対話形式で構成組んでくれて初期設定の迷いがゼロになった。\n\n検証用エージェントも地味に優秀で、動かしてから気づくはずのバグを着手前に拾ってくれる。\n\n手探りで書いてた時間が無駄だったと実感した。",
-    "topic": "claude-code-plugins",
-    "pluginId": "agent-sdk-dev",
-    "slot": "noon",
-    "tweetId": null,
-    "dryRun": false,
-    "error": "weighted length 289 exceeds 280",
-    "postedAt": "2026-11-28T11:27:53.973Z"
-  },
-  {
     "text": "Claude Codeにエラーログだけ渡して原因調べさせると、的外れな仮説から入ることが多い。\n\n再現手順まで一緒に渡すと精度が一気に上がる。\n\n結局、人間がデバッグするときの手順と同じ情報を欲しがってるだけなんだよな。\n\n楽になったようで、求められる説明責任は変わってない気がする。",
     "topic": "ai-dev",
     "pluginId": null,
@@ -269,5 +259,14 @@
     "tweetId": "2130425251137778089",
     "dryRun": false,
     "postedAt": "2026-12-08T22:12:16.037Z"
+  },
+  {
+    "text": "Midjourneyで画像作って、文章の説明はClaudeに書かせることが増えた。\n\n得意なモデルに振り分けるだけで、作業の質感が別物になる。\n\n1つのAIで完結させようとしてた頃より、分業前提の方が出来上がりが早い。",
+    "topic": "ai-tools",
+    "pluginId": null,
+    "slot": "noon",
+    "tweetId": null,
+    "dryRun": true,
+    "postedAt": "2026-12-09T05:21:11.906Z"
   }
 ]
