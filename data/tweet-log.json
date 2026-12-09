@@ -1,14 +1,5 @@
 [
   {
-    "text": "変数名に迷った時間、後から見返すと大体無駄じゃなかった。\n\nとりあえず`data`とか`temp`で逃げたところ、半年後の自分が一番読めなくなってる。\n\n命名に5分かけるか、将来の自分の解読時間を増やすか、実は同じ天秤に乗ってる。",
-    "topic": "engineering",
-    "pluginId": null,
-    "slot": "morning",
-    "tweetId": "2128187596450783742",
-    "dryRun": false,
-    "postedAt": "2026-12-02T18:00:37.583Z"
-  },
-  {
     "text": "同じ質問をPerplexityとClaudeに投げて、情報の集め方の違いが面白かった。\n\nPerplexityは出典付きで素早く広く拾ってくる。Claudeは一歩引いて前提から疑ってくる。\n\n「調べる」と「考える」、ツールで得意分野が分かれてる気がする。",
     "topic": "ai-tools",
     "pluginId": null,
@@ -268,5 +259,14 @@
     "tweetId": null,
     "dryRun": true,
     "postedAt": "2026-12-09T05:28:38.036Z"
+  },
+  {
+    "text": "一覧画面が重いって相談されて見てみたら、1件ずつ別クエリで取りに行ってた。件数増えるたびに比例して遅くなる、典型的なやつ。\n\n直すの自体は簡単なんだけど、気づかれないまま本番に乗ってることの方が怖い。\n\n動いてる、は正しいの証明にならない。",
+    "topic": "db-knowledge",
+    "pluginId": null,
+    "slot": "morning",
+    "tweetId": "2130565636946595972",
+    "dryRun": false,
+    "postedAt": "2026-12-09T07:30:06.610Z"
   }
 ]
