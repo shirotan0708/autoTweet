@@ -1,14 +1,5 @@
 [
   {
-    "text": "公式プラグイン「claude-opus-4-5-migration」、Sonnet 4.xからOpus 4.5への移行作業で使ってみた。\n\nモデル文字列の書き換えだけでなくプロンプト側の調整まで自動でやってくれて、手作業で潰すはずだった微調整の時間がごっそり減った。\n\n地味な移行作業ほど自動化の恩恵でかいな。",
-    "topic": "claude-code-plugins",
-    "pluginId": "claude-opus-4-5-migration",
-    "slot": "night",
-    "tweetId": "2127551975336153113",
-    "dryRun": false,
-    "postedAt": "2026-11-30T23:54:53.722Z"
-  },
-  {
     "text": "プロンプトに「簡潔に」って入れるだけで出力の質変わること多い。\n\n長文で丁寧に書くほど精度上がると思い込んでたけど、むしろ余計な前提が紛れ込んでノイズになってた。\n\n指示は足すより削る方が効くこともある、最近学んだこと。",
     "topic": "ai-basics",
     "pluginId": null,
@@ -268,5 +259,14 @@
     "tweetId": null,
     "dryRun": true,
     "postedAt": "2026-12-09T05:25:17.680Z"
+  },
+  {
+    "text": "レビューで「ここ、なぜこの実装にしたか」って聞かれて答えに詰まったことがある。\n\n動くから良しで進めた箇所ほど、後から突っ込まれると説明できない。\n\nコメントに残すべきは「何をしたか」じゃなくて「何を諦めたか」なんだよな。",
+    "topic": "engineering",
+    "pluginId": null,
+    "slot": "noon",
+    "tweetId": null,
+    "dryRun": true,
+    "postedAt": "2026-12-09T05:27:18.807Z"
   }
 ]
