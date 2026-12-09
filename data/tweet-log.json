@@ -1,14 +1,5 @@
 [
   {
-    "text": "N+1問題、ORMのログ出力眺めてて気づくパターン多い。\n\n実装中は気づかなくて、SQLが大量に流れてるの見て初めて「あ、これループの中でクエリ投げてる」ってなる。\n\neager loading入れるだけで解決するのに、気づくまでが長い。",
-    "topic": "db-knowledge",
-    "pluginId": null,
-    "slot": "night",
-    "tweetId": "2128043616538964346",
-    "dryRun": false,
-    "postedAt": "2026-12-02T08:28:30.112Z"
-  },
-  {
     "text": "変数名に迷った時間、後から見返すと大体無駄じゃなかった。\n\nとりあえず`data`とか`temp`で逃げたところ、半年後の自分が一番読めなくなってる。\n\n命名に5分かけるか、将来の自分の解読時間を増やすか、実は同じ天秤に乗ってる。",
     "topic": "engineering",
     "pluginId": null,
@@ -268,5 +259,14 @@
     "tweetId": null,
     "dryRun": true,
     "postedAt": "2026-12-09T05:28:11.707Z"
+  },
+  {
+    "text": "Google、画像生成AI「Nano Banana 3」を発表。無料ユーザーも使えるのがポイントらしい。\n\n画像内の要素を個別に編集できたり、レイヤー分割・透過背景まで対応とのこと。\n\nデザイン案をAIに丸投げする時代がもうすぐそこまで来てる感覚。無料で、っていうのが地味に怖い。",
+    "topic": "it-news",
+    "pluginId": null,
+    "slot": "noon",
+    "tweetId": null,
+    "dryRun": true,
+    "postedAt": "2026-12-09T05:28:38.036Z"
   }
 ]
