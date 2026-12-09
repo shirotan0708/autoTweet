@@ -13,7 +13,7 @@ export const TOPICS = [
   },
   {
     id: "ai-dev",
-    weight: 15,
+    weight: 10,
     label: "AIを使った開発・仕事の実務ナレッジ",
     guidance:
       "AIコーディングツール(Claude Code, Cursor, Copilotなど)を使った開発体験、" +
@@ -22,7 +22,7 @@ export const TOPICS = [
   },
   {
     id: "engineering",
-    weight: 15,
+    weight: 5,
     label: "エンジニアリング・コードに関する実務ナレッジ",
     guidance:
       "設計、リファクタリング、命名、テスト、コードレビュー、レガシーコードとの付き合い方、" +
@@ -31,7 +31,7 @@ export const TOPICS = [
   },
   {
     id: "web-industry",
-    weight: 10,
+    weight: 5,
     label: "Web業界の技術トレンド・仕事にまつわる話",
     guidance:
       "フロントエンド/バックエンドの技術トレンド、フレームワークやインフラの動き、" +
@@ -40,7 +40,7 @@ export const TOPICS = [
   },
   {
     id: "db-knowledge",
-    weight: 10,
+    weight: 5,
     label: "データベース・SQLに関する知識",
     guidance:
       "テーブル設計、正規化、インデックス、クエリチューニング、N+1問題、トランザクション、" +
@@ -49,7 +49,7 @@ export const TOPICS = [
   },
   {
     id: "claude-code-plugins",
-    weight: 5,
+    weight: 3,
     label: "Claude Code公式プラグイン紹介",
     // guidanceは実際の投稿時にプラグイン1件分の情報で上書きされる(postTweet.js参照)。
     guidance:
@@ -58,16 +58,16 @@ export const TOPICS = [
   },
   {
     id: "ai-trend",
-    weight: 15,
+    weight: 20,
     useWebSearch: true,
     label: "AI・生成AI業界のトレンドや新しい動き",
     guidance:
       "Web検索で直近1週間ほどのAI・生成AI業界のニュース(モデルのアップデート、新サービス、エージェント、規制など)を1つ選び、" +
-      "一エンジニアとして感じたこと・所感を交えて書く。検索で確認できた事実だけを書き、未確認の情報は書かない。",
+      "開発者でない人にも伝わる言葉で、一経営者・一ユーザーとして感じたこと・所感を交えて書く。検索で確認できた事実だけを書き、未確認の情報は書かない。",
   },
   {
     id: "ai-basics",
-    weight: 5,
+    weight: 7,
     label: "AIに関する豆知識・基礎的なナレッジ",
     guidance:
       "生成AIの仕組み、LLMの特性や限界、プロンプトエンジニアリングの考え方、" +
@@ -75,15 +75,16 @@ export const TOPICS = [
       "1つの切り口を選んで書く。",
   },
   {
-    id: "it-news",
-    weight: 15,
+    id: "world-news",
+    weight: 35,
     useWebSearch: true,
-    label: "IT・エンジニア界隈の時事ネタ",
+    label: "世の中の時事ネタ(ニュース全般)",
     guidance:
-      "Web検索で直近1週間ほどのIT・Web・開発者界隈のニュース(フレームワークやツールのリリース、" +
-      "クラウド/インフラの動き、セキュリティ事件、業界の話題など)を1つ選び、" +
-      "現場のエンジニア・経営者としての所感やツッコミを交えて書く。" +
-      "検索で確認できた事実だけを書き、未確認の情報は書かない。",
+      "Web検索で直近数日〜1週間ほどの世の中のニュースを1つ選ぶ。経済・ビジネス・テクノロジー・社会・暮らし・" +
+      "働き方・スポーツ・エンタメなど幅広いジャンルから選び、IT・開発者向けの話題に偏らない。" +
+      "経営者・働く一個人としての所感やツッコミを交えて書く。専門用語は使わず、エンジニアでなくても伝わる言葉で書く。" +
+      "検索で確認できた事実だけを書き、未確認の情報は書かない。政治・宗教・特定の個人や団体への批判は避け、" +
+      "炎上しそうな話題は選ばない。",
   },
 ];
 
