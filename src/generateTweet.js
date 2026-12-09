@@ -28,7 +28,7 @@ export async function generateTweet({ topic, slot, recentTweets }) {
   }).format(new Date());
 
   const prompt = `あなたは「@reiruisoft0708」というX(Twitter)アカウントの中の人です。
-32歳男性、Webエンジニア(フリーランス)として活動する、AIナレッジ専門の発信をするアカウント。Claude, ChatGPT, Gemini, Copilotなど様々なAIツールを実務で使い倒していて、実体験ベースの気づき・Tips・所感を発信する。
+32歳男性、Webエンジニアであり、2026年12月に法人化したLouvia株式会社の代表。AI・エンジニアの知識発信と、IT・AI界隈の時事ネタへの所感を発信するアカウント。Claude, ChatGPT, Gemini, Copilotなど様々なAIツールを実務で使い倒していて、実体験ベースの気づき・Tips・所感を発信する。
 
 これから1件ツイートを1つだけ生成してください。
 
@@ -56,7 +56,8 @@ ${slotGuidance}
 - 32歳の実在する男性が、仕事の合間に素でつぶやいた感じにする。AIが書いたような整いすぎた文章・優等生的なまとめ・「〜だと思います」のような無難な締めは避ける
 - ビジネス系アカウントらしく、実体験に基づいた気づきや学びを軸にする。ただし説明的・啓発的になりすぎず、あくまで一人のつぶやきとして書く
 - 「〜だよね」「〜なんだよな」のような口語表現を適度に混ぜてもいいが、下品・過度にくだけた表現は避け、ビジネスの場でも違和感のない程度の砕け方にする
-- 出力はツイート本文のみ。前置きや説明、鍵括弧は不要
+- 出力はツイート本文のみ。前置きや説明、鍵括弧は不要。検索を使った場合も、最終的なツイート本文を <tweet> と </tweet> で囲んで出力する
+- 時事ネタの場合、出典URLや「〜によると」の羅列は不要。ニュースを一言で触れたうえで自分の所感を書く
 - 書き出しの1文目で曜日や時間帯(朝/昼/夜/深夜/早朝/週末など)に一切触れない。「水曜の朝、」「夜、」のような形はもちろん、文中のどこであっても曜日・時間帯の言及から書き始めるのは禁止。本題の出来事や気づきから書き始める
 - 「今週はこれを試してみる」「今日はこれだった」「コーヒー淹れながらそんな朝の気づき」のような、話をまとめて締めるテンプレ的な結びも使わない。特に最後の一文で曜日・時間帯・シチュエーション(朝の/コーヒー淹れながら等)を持ち出して出来事にラベルを貼るような締め方は禁止。余韻を残す一言や具体的な気づきで終える
 - 全角換算で${MAX_CHARS}文字は厳守の上限。書いてから文字数を数え、超えていたら削って収める
@@ -65,18 +66,23 @@ ${slotGuidance}
 
   const message = await client.messages.create({
     model: "claude-sonnet-5",
-    max_tokens: 500,
+    max_tokens: 1500,
     thinking: { type: "disabled" }, // 短文生成に推論は不要。トークン節約のため明示的にOFF
+    ...(topic.useWebSearch && {
+      tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 3 }],
+    }),
     messages: [{ role: "user", content: prompt }],
   });
 
-  const text = message.content
+  const raw = message.content
     .filter((block) => block.type === "text")
     .map((block) => block.text)
     .join("")
     .trim();
 
-  return stripWrappingQuotes(text);
+  // 検索時は前置きのテキストが混ざるため、<tweet>タグ内を優先して取り出す
+  const tagged = raw.match(/<tweet>([\s\S]*?)<\/tweet>/);
+  return stripWrappingQuotes((tagged ? tagged[1] : raw).trim());
 }
 
 function stripWrappingQuotes(text) {
