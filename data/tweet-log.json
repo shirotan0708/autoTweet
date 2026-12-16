@@ -1,14 +1,5 @@
 [
   {
-    "text": "関数名に「temp」ってつけたまま半年放置したコード、今日発掘した。\n\n自分で書いたのに中身覚えてなくて、変数名だけ頼りに読み解く羽目になった。\n\n「後で直す」の後で、来たことがない。\n\n命名は未来の自分への手紙だと痛感する。",
-    "topic": "engineering",
-    "pluginId": null,
-    "slot": "noon",
-    "tweetId": null,
-    "dryRun": true,
-    "postedAt": "2026-12-09T05:23:28.239Z"
-  },
-  {
     "text": "npm、また416パッケージ分バージョンが汚染されたらしい。chalkやaxiosみたいな超定番まで巻き込まれてるのが怖い。\n\n便利に使ってるパッケージ、中身まで読んでる人なんてほぼいないわけで。\n\n信頼って結局、数字の大きさじゃないんだよな。",
     "topic": "it-news",
     "pluginId": null,
@@ -270,5 +261,14 @@
     "tweetId": "2133200932544340046",
     "dryRun": false,
     "postedAt": "2026-12-16T14:01:50.057Z"
+  },
+  {
+    "text": "Claude Codeのcommit-commandsってプラグイン、変更内容見てコミットメッセージまで考えてくれるの地味に助かる。\n\n今日も修正入れた後「これコミットして」って言うだけでメッセージ案出してきて、確認して流すだけで終わった。\n\n文章考える手間が消えるだけでこんな楽になるのかと。",
+    "topic": "claude-code-plugins",
+    "pluginId": "commit-commands",
+    "slot": "night",
+    "tweetId": "2133293263880597646",
+    "dryRun": false,
+    "postedAt": "2026-12-16T20:08:43.642Z"
   }
 ]
