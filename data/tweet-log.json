@@ -1,14 +1,5 @@
 [
   {
-    "text": "公式プラグインのcode-review、PRに流したら複数のエージェントが分担してレビューしてくれた。\n\n確信度スコアで指摘を絞ってくれるの地味に助かる。全部拾うと誤検知だらけで逆に見づらいんだよな。\n\n人間がやる一次チェック、だいぶ減らせそう。",
-    "topic": "claude-code-plugins",
-    "pluginId": "code-review",
-    "slot": "noon",
-    "tweetId": null,
-    "dryRun": true,
-    "postedAt": "2026-12-09T05:22:12.890Z"
-  },
-  {
     "text": "Claude Codeにリファクタリング任せたら、動くけど元の設計思想を無視したコードが出てきた。\n\n動作要件は満たしてるのに、なんか違う感じ。\n\nAIは「今動くか」で判断するけど、人間は「将来も保守できるか」まで見てるんだよな。この差、地味に大きい。",
     "topic": "ai-dev",
     "pluginId": null,
@@ -270,5 +261,14 @@
     "tweetId": "2132970538951704584",
     "dryRun": false,
     "postedAt": "2026-12-15T22:46:19.946Z"
+  },
+  {
+    "text": "同じ資料作成でも、構成案はChatGPT、画像調整はNano Banana、情報収集はPerplexityって自然に使い分けるようになった。\n\n全部一つで完結させようとしなくていいんだよな。\n\n道具箱が増えただけで、仕事の進め方そのものが変わった気がする。",
+    "topic": "ai-tools",
+    "pluginId": null,
+    "slot": "night",
+    "tweetId": "2133063634242965674",
+    "dryRun": false,
+    "postedAt": "2026-12-16T04:56:15.576Z"
   }
 ]
