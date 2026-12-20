@@ -1,14 +1,5 @@
 [
   {
-    "text": "Googleのビジネス向けAIエージェント、自社モデルだけじゃなくOpenAIやAnthropicのモデルまで選んで使えるようになるらしい。\n\n競合のモデルも取り込んで「使う場」になる方を取りに行く発想、経営としては納得感しかない。\n\n自社技術で囲い込む時代、もう終わりつつあるのかもな。",
-    "topic": "ai-trend",
-    "pluginId": null,
-    "slot": "morning",
-    "tweetId": "2130982490382725155",
-    "dryRun": false,
-    "postedAt": "2026-12-10T11:06:32.236Z"
-  },
-  {
     "text": "学研の共通IDに不正アクセス、未成年含む最大262万件の情報漏えいのニュース見た。\n\n同時期に「ウマ娘」「グラブル」も障害でクラウド移行中らしい。\n\n便利な仕組みほど、止まった時の影響範囲がでかいんだよな。自社だけ気をつけてても防ぎきれない世界になってる。",
     "topic": "it-news",
     "pluginId": null,
@@ -270,5 +261,15 @@
     "tweetId": "2134312916983669032",
     "dryRun": false,
     "postedAt": "2026-12-19T15:40:27.811Z"
+  },
+  {
+    "text": "見積もり出す時、作業時間より先に「誰が対応できるか」を考えるようになった。\n\n個人の頃は自分のスキルだけが変数だったけど、今は人を含めた変数が増えた分、読みが外れる怖さも増えた気がする。\n\nできる、と、できる体制がある、は別物なんだよな。",
+    "topic": "web-industry",
+    "pluginId": null,
+    "slot": "morning",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-20T01:42:53.294Z"
   }
 ]
