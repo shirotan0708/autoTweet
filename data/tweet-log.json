@@ -1,14 +1,5 @@
 [
   {
-    "text": "Perplexityで調べ物してて気づいたんだけど、検索源まで並べて見せてくれるから裏取りの手間が減る。\n\nChatGPTで壁打ちしてGemini で広げてPerplexityで裏取り、みたいに役割分担が自然とできてきた。\n\n1つに頼るより組み合わせる方が結局早い。",
-    "topic": "ai-tools",
-    "pluginId": null,
-    "slot": "morning",
-    "tweetId": "2131357348627173533",
-    "dryRun": false,
-    "postedAt": "2026-12-11T11:56:05.396Z"
-  },
-  {
     "text": "Googleが新しいAIエージェント「Minis」を発表したらしい。かわいいキャラの見た目をまとってるのが地味に効いてる。\n\n機能より先に、見た目で「使ってもいいかな」と思わせる設計。\n\nツールじゃなくて相棒感を出しにきてるの、ユーザー心理よく分かってるなと思った。",
     "topic": "ai-trend",
     "pluginId": null,
@@ -273,5 +264,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-20T15:56:30.483Z"
+  },
+  {
+    "text": "Google、企業向けのGeminiエージェントを本格展開して、他社のClaudeも選べるようにしたらしい。\n\n来週にはOpenAIのモデルまで選択肢に加わる予定とのこと。\n\nどのAIを使うかより、どう組み合わせて任せるかを考える時代になったんだな。\n\n一人で全部やってた頃とは、求められる判断が変わってきてる。",
+    "topic": "ai-trend",
+    "pluginId": null,
+    "slot": "morning",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-21T01:52:07.811Z"
   }
 ]
