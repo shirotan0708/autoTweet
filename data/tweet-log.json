@@ -1,14 +1,5 @@
 [
   {
-    "text": "Googleが新しいAIエージェント「Minis」を発表したらしい。かわいいキャラの見た目をまとってるのが地味に効いてる。\n\n機能より先に、見た目で「使ってもいいかな」と思わせる設計。\n\nツールじゃなくて相棒感を出しにきてるの、ユーザー心理よく分かってるなと思った。",
-    "topic": "ai-trend",
-    "pluginId": null,
-    "slot": "noon",
-    "tweetId": "2131466185023893608",
-    "dryRun": false,
-    "postedAt": "2026-12-11T19:08:34.003Z"
-  },
-  {
     "text": "テーブル設計を見直してたら、正規化しすぎて逆に重くなってる箇所があった。\n\n正しさと速さは別軸なんだよな。\n\n教科書通りに割るのが正解とは限らなくて、実際のアクセスパターン見てから崩す勇気も要る。\n\n設計に絶対解はない、って実感する夜。",
     "topic": "db-knowledge",
     "pluginId": null,
@@ -274,5 +265,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-21T01:52:07.811Z"
+  },
+  {
+    "text": "マイクロソフトのナデラCEOが、AIで脆弱性が見つかりやすくなった分、守る側もAIを安く早く使えるようにすべきだと発言してた。\n\n攻めも守るも同じAIを使う構図、もう矛と盾の区別がついてない。\n\n便利の裏で、セキュリティにかける体力の差がそのまま命運を分ける時代だなと。",
+    "topic": "it-news",
+    "pluginId": null,
+    "slot": "noon",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-21T10:13:48.042Z"
   }
 ]
