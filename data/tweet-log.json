@@ -1,14 +1,5 @@
 [
   {
-    "text": "Claude Codeに「ここ直して」とだけ投げたら、意図と違う箇所まで触られて差し戻した。\n\n指示の粒度って結局こっちの責任なんだよな。\n\nざっくり頼んで完璧な答えを期待するのは、人に対してもAIに対しても同じ無理筋だった。",
-    "topic": "ai-dev",
-    "pluginId": null,
-    "slot": "night",
-    "tweetId": "2131940521626980778",
-    "dryRun": false,
-    "postedAt": "2026-12-13T02:33:24.669Z"
-  },
-  {
     "text": "OpenAIの新モデル「GPT-6.3 Astra」、動画や音声をそのまま理解できて、しかも料金は据え置きらしい。\n\n性能上がるたびに値段も上がるもんだと思ってたけど、最近は逆のパターンが増えてきた気がする。\n\n進化の方向が「賢くなる」から「賢いまま安くなる」に変わってきてるの、地味に経営者目線でありがたい。",
     "topic": "it-news",
     "pluginId": null,
@@ -278,5 +269,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-22T09:55:18.317Z"
+  },
+  {
+    "text": "Claudeの新モデル、性能上げた分だけ安全対策も強めてきたらしい。\n\n危ない使い方を検知したら自動で制限モードに切り替わる仕組みとか、強くする覚悟と抑える覚悟を同時に持ってるんだなと。\n\n攻めだけ尖らせるのは簡単だけど、同時に手綱も締めるのは地味に体力いる。\n\n自分の会社も見習いたい。",
+    "topic": "ai-trend",
+    "pluginId": null,
+    "slot": "night",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-22T17:50:23.556Z"
   }
 ]
