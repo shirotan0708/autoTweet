@@ -1,14 +1,5 @@
 [
   {
-    "text": "Midjourneyで資料用の画像作ってて改めて思ったけど、言葉選び一つで出てくる絵の空気感が全然変わる。\n\n文章書く仕事してても、プロンプトの精度ってまた別の筋肉だなと感じる。\n\n伝え方の訓練、意外とここでも効いてくる。",
-    "topic": "ai-tools",
-    "pluginId": null,
-    "slot": "noon",
-    "tweetId": "2131809101307113580",
-    "dryRun": false,
-    "postedAt": "2026-12-12T17:51:11.615Z"
-  },
-  {
     "text": "Claude Codeに「ここ直して」とだけ投げたら、意図と違う箇所まで触られて差し戻した。\n\n指示の粒度って結局こっちの責任なんだよな。\n\nざっくり頼んで完璧な答えを期待するのは、人に対してもAIに対しても同じ無理筋だった。",
     "topic": "ai-dev",
     "pluginId": null,
@@ -277,5 +268,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-22T03:42:10.696Z"
+  },
+  {
+    "text": "OpenAIが、パソコン操作そのものをAIに任せられる新機能を出したらしい。\n\n指示するだけで画面operationまで代行してくれるのは便利だけど、任せた分だけ「見てない間に何が起きてるか分からない」不安も増える。\n\n便利と不安はいつも同じ速度で増えていく。",
+    "topic": "it-news",
+    "pluginId": null,
+    "slot": "noon",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-22T09:55:18.317Z"
   }
 ]
