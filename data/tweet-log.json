@@ -1,14 +1,5 @@
 [
   {
-    "text": "Anthropicが新モデルの事前学習、リスク評価を理由に来月まで延期したらしい。\n\n出せるのに出さない、って判断、経営目線だと相当勇気いるやつ。\n\n速さで勝負する業界で「一旦止める」を選べるの、地味にすごい基準だなと思った。",
-    "topic": "ai-trend",
-    "pluginId": null,
-    "slot": "morning",
-    "tweetId": "2131723521533333713",
-    "dryRun": false,
-    "postedAt": "2026-12-12T12:11:07.834Z"
-  },
-  {
     "text": "Midjourneyで資料用の画像作ってて改めて思ったけど、言葉選び一つで出てくる絵の空気感が全然変わる。\n\n文章書く仕事してても、プロンプトの精度ってまた別の筋肉だなと感じる。\n\n伝え方の訓練、意外とここでも効いてくる。",
     "topic": "ai-tools",
     "pluginId": null,
@@ -276,5 +267,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-21T20:02:58.817Z"
+  },
+  {
+    "text": "調べものはPerplexity、文章の壁打ちはClaude、雑な思いつきはChatGPTに投げる、みたいな振り分けが自然とできてきた。\n\n得意不得意があるのを前提にすると、一つに頼りきる怖さが減る気がする。\n\n道具は増えたけど、選ぶ手間はむしろ減った。",
+    "topic": "ai-tools",
+    "pluginId": null,
+    "slot": "morning",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-22T03:42:10.696Z"
   }
 ]
