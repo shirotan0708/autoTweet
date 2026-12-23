@@ -1,15 +1,5 @@
 [
   {
-    "text": "イラストAC」運営に不正アクセスがあって、クリエイターの個人情報が漏れたらしい。復旧まで1週間以上止まってるのを見ると他人事じゃないなと思う。\n\n便利なサービスほど止まった時の影響範囲が広い。\n\n便利さの裏にある「止まった時どうするか」まで、経営する側は考えておかないとなと改めて感じた。",
-    "topic": "it-news",
-    "pluginId": null,
-    "slot": "night",
-    "tweetId": null,
-    "dryRun": false,
-    "error": "weighted length 281 exceeds 280",
-    "postedAt": "2026-12-14T02:19:38.325Z"
-  },
-  {
     "text": "AIに「このバグ直して」と頼んだら、原因箇所だけじゃなく周辺の処理まで整理し始めて、結果的に思ってた以上に綺麗になった。\n\n頼んだ範囲より一歩広く動いてくれる時があるの、地味にありがたい。\n\n指示通り以上の仕事、人間でも憧れるやつだなと思った。",
     "topic": "ai-dev",
     "pluginId": null,
@@ -280,5 +270,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-23T09:40:49.320Z"
+  },
+  {
+    "text": "同じ質問をClaudeとChatGPTに投げると、返ってくる答えの「自信の出し方」が違うんだよな。\n\n断定するやつと、前提条件を並べてくるやつ。\n\n性能の差より性格の差に見えてきて、最近はどっちが正しいかより、どっちの言い方が今欲しいかで選んでる。",
+    "topic": "ai-basics",
+    "pluginId": null,
+    "slot": "night",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-23T17:43:48.949Z"
   }
 ]
