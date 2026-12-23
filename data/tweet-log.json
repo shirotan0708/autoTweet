@@ -1,14 +1,5 @@
 [
   {
-    "text": "Googleの新しい画像生成、Nano Banana 3を試してみた。\n\n画像の中の一部分だけ選んで直せるのがかなり便利。全体作り直さなくていいから、資料の微調整が一気に楽になった。\n\n修正コストが下がると、完璧を求めずまず出してみる判断がしやすくなる。",
-    "topic": "ai-trend",
-    "pluginId": null,
-    "slot": "noon",
-    "tweetId": "2132161230634655800",
-    "dryRun": false,
-    "postedAt": "2026-12-13T17:10:25.790Z"
-  },
-  {
     "text": "イラストAC」運営に不正アクセスがあって、クリエイターの個人情報が漏れたらしい。復旧まで1週間以上止まってるのを見ると他人事じゃないなと思う。\n\n便利なサービスほど止まった時の影響範囲が広い。\n\n便利さの裏にある「止まった時どうするか」まで、経営する側は考えておかないとなと改めて感じた。",
     "topic": "it-news",
     "pluginId": null,
@@ -279,5 +270,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-23T03:07:35.570Z"
+  },
+  {
+    "text": "マイナポータルに不正アクセスあって、電子申請が一部止まったらしい。\n\n便利な仕組みほど、止まった時の影響範囲がでかいんだよな。\n\n自社のクラウド周りも、便利さばかり追ってセキュリティ後回しにしてないか、ふと手を止めて確認したくなった。",
+    "topic": "it-news",
+    "pluginId": null,
+    "slot": "noon",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-23T09:40:49.320Z"
   }
 ]
