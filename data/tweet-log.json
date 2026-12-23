@@ -1,15 +1,5 @@
 [
   {
-    "text": "OpenAIの新モデル「GPT-6.3 Astra」、動画や音声をそのまま理解できて、しかも料金は据え置きらしい。\n\n性能上がるたびに値段も上がるもんだと思ってたけど、最近は逆のパターンが増えてきた気がする。\n\n進化の方向が「賢くなる」から「賢いまま安くなる」に変わってきてるの、地味に経営者目線でありがたい。",
-    "topic": "it-news",
-    "pluginId": null,
-    "slot": "morning",
-    "tweetId": null,
-    "dryRun": false,
-    "error": "weighted length 287 exceeds 280",
-    "postedAt": "2026-12-13T09:54:45.051Z"
-  },
-  {
     "text": "Googleの新しい画像生成、Nano Banana 3を試してみた。\n\n画像の中の一部分だけ選んで直せるのがかなり便利。全体作り直さなくていいから、資料の微調整が一気に楽になった。\n\n修正コストが下がると、完璧を求めずまず出してみる判断がしやすくなる。",
     "topic": "ai-trend",
     "pluginId": null,
@@ -279,5 +269,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-22T17:50:23.556Z"
+  },
+  {
+    "text": "Claudeの新モデル、性能も機能も上がったのに値段はそのままだったらしい。\n\n進化してるのに価格据え置きって、企業努力なのかシェア争いの本気度なのか考えてしまう。\n\nこっちとしては単純にありがたいし、使い倒す側の責任も増す気がする。",
+    "topic": "ai-trend",
+    "pluginId": null,
+    "slot": "morning",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-23T03:07:35.570Z"
   }
 ]
