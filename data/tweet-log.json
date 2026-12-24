@@ -1,14 +1,5 @@
 [
   {
-    "text": "Claude Duetが待ちリスト無しで一般提供になったらしい。\n\n先回りして動くエージェント、頼む前に動いてくれるのは便利だけど、経営者的には「どこまで勝手に判断させるか」の線引きがまず気になる。\n\n便利さと制御のバランス、結局ここが一番難しい。",
-    "topic": "ai-trend",
-    "pluginId": null,
-    "slot": "noon",
-    "tweetId": "2132547360299286994",
-    "dryRun": false,
-    "postedAt": "2026-12-14T18:44:46.309Z"
-  },
-  {
     "text": "法人化してから見積もり出す時、妙に慎重になった自分がいる。\n\n個人の時は多少無理しても自分の時間削ればよかったけど、今は人や会社の看板背負ってる分、安請け合いできない。\n\nフリーランス気分が抜けるのに時間かかるタイプらしい。",
     "topic": "web-industry",
     "pluginId": null,
@@ -281,5 +272,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-24T03:01:30.613Z"
+  },
+  {
+    "text": "AIコーディングツールに「このまま進めて」って任せた結果、聞いてない範囲まで書き換えられてた経験、何回かある。\n\n指示は具体的すぎるくらいでちょうどいいと最近学んだ。\n\n便利さに甘えると、後で差分の確認作業が倍になる。",
+    "topic": "ai-dev",
+    "pluginId": null,
+    "slot": "noon",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-24T09:56:43.953Z"
   }
 ]
