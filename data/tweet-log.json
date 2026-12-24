@@ -1,14 +1,5 @@
 [
   {
-    "text": "AIに「このバグ直して」と頼んだら、原因箇所だけじゃなく周辺の処理まで整理し始めて、結果的に思ってた以上に綺麗になった。\n\n頼んだ範囲より一歩広く動いてくれる時があるの、地味にありがたい。\n\n指示通り以上の仕事、人間でも憧れるやつだなと思った。",
-    "topic": "ai-dev",
-    "pluginId": null,
-    "slot": "morning",
-    "tweetId": "2132422976817782936",
-    "dryRun": false,
-    "postedAt": "2026-12-14T10:30:30.944Z"
-  },
-  {
     "text": "Claude Duetが待ちリスト無しで一般提供になったらしい。\n\n先回りして動くエージェント、頼む前に動いてくれるのは便利だけど、経営者的には「どこまで勝手に判断させるか」の線引きがまず気になる。\n\n便利さと制御のバランス、結局ここが一番難しい。",
     "topic": "ai-trend",
     "pluginId": null,
@@ -280,5 +271,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-23T17:43:48.949Z"
+  },
+  {
+    "text": "メガバンク3行そろって、古いiOSのままだと不正送金対策アプリが使えなくなるって発表してた。\n\nセキュリティ強化のためにOSのアップデートを事実上義務化する時代なんだな。\n\n便利さを保つコストが、知らないうちにユーザー側にも回ってきてる。\n\n自分のスマホも設定開いて確認した。",
+    "topic": "it-news",
+    "pluginId": null,
+    "slot": "morning",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-24T03:01:30.613Z"
   }
 ]
