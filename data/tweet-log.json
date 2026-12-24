@@ -1,14 +1,5 @@
 [
   {
-    "text": "法人化してから見積もり出す時、妙に慎重になった自分がいる。\n\n個人の時は多少無理しても自分の時間削ればよかったけど、今は人や会社の看板背負ってる分、安請け合いできない。\n\nフリーランス気分が抜けるのに時間かかるタイプらしい。",
-    "topic": "web-industry",
-    "pluginId": null,
-    "slot": "night",
-    "tweetId": "2132751702680129658",
-    "dryRun": false,
-    "postedAt": "2026-12-15T08:16:45.295Z"
-  },
-  {
     "text": "GoogleのGemini Live、会話を切った後も裏で作業を続けてくれるようになったらしい。\n\n電話切った後に秘書が動き続けてるみたいな感覚。\n\n「お願いして終わり」じゃなく「お願いしてからが本番」になってきてる気がする。",
     "topic": "it-news",
     "pluginId": null,
@@ -282,5 +273,15 @@
     "dryRun": false,
     "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
     "postedAt": "2026-12-24T09:56:43.953Z"
+  },
+  {
+    "text": "Claude Codeの公式プラグイン「explanatory-output-style」を試した。\n\nなぜその実装にしたか、設計の意図まで解説してくれるから、コードを読むだけじゃ気づかなかった判断基準が見えてくる。\n\nただ使うより、理由を知ると次の自分の判断が変わる気がした。",
+    "topic": "claude-code-plugins",
+    "pluginId": "explanatory-output-style",
+    "slot": "night",
+    "tweetId": null,
+    "dryRun": false,
+    "error": "{\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "postedAt": "2026-12-24T17:32:02.722Z"
   }
 ]
